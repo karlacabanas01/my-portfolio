@@ -34,6 +34,15 @@ const projects: Project[] = [
     tags: ["Next.js", "SEO", "Responsive"],
   },
   {
+    name: "Salud Femme",
+    description:
+      "Sitio web para matrona en Talca y Linares: servicios, precios, testimonios, blog y agendamiento por WhatsApp.",
+    url: "https://saludfemme.cl/",
+    img: "/img/proyectos/saludfemme.png",
+    category: "Frontend / UI",
+    tags: ["Next.js", "SEO", "Responsive"],
+  },
+  {
     name: "Academia Bluewater",
     description:
       "Plataforma educativa moderna desplegada en AWS con CloudFront.",
