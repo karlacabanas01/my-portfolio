@@ -1,19 +1,14 @@
-import { Typewriter } from "react-simple-typewriter";
+type Props = { text: string; fullText: string };
 
-const TypingTitle = () => {
+const TypingTitle = ({ text, fullText }: Props) => {
   return (
-    <h2 className="text-2xl md:text-3xl font-semibold mb-4">
-      👩‍💻{" "}
-      <span className="">
-        <Typewriter
-          words={["¡Hola! Soy Karla Cabañas", "Desarrolladora de Software"]}
-          loop={1} // Solo se escribe una vez
-          cursor
-          cursorStyle="_"
-          typeSpeed={100}
-        />
+    <p className="text-lg md:text-xl font-mono text-gray-300 min-h-[1.75rem]">
+      <span className="sr-only">{fullText}</span>
+      <span aria-hidden="true">
+        <span className="text-custom-pink">&gt;</span> {text}
+        <span className="animate-pulse text-custom-pink">_</span>
       </span>
-    </h2>
+    </p>
   );
 };
 

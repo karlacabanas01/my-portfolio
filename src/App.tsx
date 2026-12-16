@@ -11,9 +11,8 @@ const App: React.FC = () => {
   return (
     <div className="text-black">
       <Header />
+      <About />
       <main className="container mx-auto py-8">
-        <About />
-
         <HardSkills />
         <Projects />
 
