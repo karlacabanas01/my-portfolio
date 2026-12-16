@@ -24,7 +24,7 @@ const Header = () => {
 
   const phoneNumber = "56994955949";
   const message =
-    "Hola Karla, vi tu portafolio y me gustaría conversar contigo.";
+    "¡Hola Karla! ¿Cómo estás? Me gustó tu portafolio y quisiera cotizar mi página web.";
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
     message
   )}`;
